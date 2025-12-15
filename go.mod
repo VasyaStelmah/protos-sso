@@ -1,4 +1,4 @@
-module demo/sso-tuzov
+module github.com/VasyaStelmah/protos-sso
 
 go 1.24.0
 
