@@ -3,6 +3,7 @@
 # Запуск для генерации go кода за proto 
 # task generate
 
+
 version: "3"
 
 tasks:
